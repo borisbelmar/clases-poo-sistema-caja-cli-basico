@@ -1,6 +1,5 @@
 package sistemacaja;
 
-import java.time.LocalDate;
 import java.util.Date;
 
 public class Venta {
@@ -46,5 +45,9 @@ public class Venta {
 
     public void setFechaVenta(Date fechaVenta) {
         this.fechaVenta = fechaVenta;
+    }
+
+    public long getTotal() {
+        return (long) cantidad * precioUnitario;
     }
 }
